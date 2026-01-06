@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0183a538ad57418dab02bac9a04e1102, type: 3}
+  m_Name: EffectsSettings
+  m_EditorClassIdentifier: 
+  _gameOverEffectPref: {fileID: 4726059001376409370, guid: dd0daac194925474990ec82d64ca1b9d, type: 3}
+  _pickUpBonusEffectPref: {fileID: 198775711918408132, guid: 68979474e21ee744dbe559abc96b205b, type: 3}
+  _brickCollisionEffectPref: {fileID: 114837977626572144, guid: cd336cd585fd3cd4ea7bf3b782fbe81b, type: 3}
+  _brickDestroyEffectPref: {fileID: 198907690483940606, guid: 94f62bbb6163793489101eced0e66c1f, type: 3}

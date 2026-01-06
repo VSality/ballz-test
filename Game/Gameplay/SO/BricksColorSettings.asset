@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ea300e0b9125a44e8f5ccd0db5b1e8c, type: 3}
+  m_Name: BricksColorSettings
+  m_EditorClassIdentifier: 
+  _colors:
+  - {r: 0, g: 1, b: 0.048275948, a: 1}
+  - {r: 1, g: 0.9724138, b: 0, a: 1}
+  - {r: 1, g: 0.39310342, b: 0, a: 1}
+  - {r: 1, g: 0, b: 0, a: 1}
+  - {r: 1, g: 0, b: 0.47586203, a: 1}
+  - {r: 0.9034486, g: 0, b: 1, a: 1}
+  - {r: 0.3241377, g: 0, b: 1, a: 1}
+  - {r: 0, g: 0.5448277, b: 1, a: 1}
+  - {r: 0, g: 1, b: 0.9172416, a: 1}
+  - {r: 0, g: 1, b: 0.54482746, a: 1}
